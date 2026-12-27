@@ -1,3 +1,5 @@
+import ManagementKpiSection from './components/dashboard/ManagementKpiSection'
+
 function App() {
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900">
@@ -26,13 +28,7 @@ function App() {
         </section>
 
         {/* KPI */}
-        <section className="mb-8">
-          <h2 className="mb-4 text-lg font-semibold">Ключевые показатели</h2>
-
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
-            {/* KPI-карточки добавим на следующем этапе */}
-          </div>
-        </section>
+        <ManagementKpiSection />
 
         {/* Динамика контактов */}
         <section className="mb-8 rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
