@@ -1,4 +1,5 @@
 import ManagementKpiSection from './components/dashboard/ManagementKpiSection'
+import ContactDynamicsSection from './components/dashboard/ContactDynamicsSection'
 
 function App() {
   return (
@@ -31,9 +32,7 @@ function App() {
         <ManagementKpiSection />
 
         {/* Динамика контактов */}
-        <section className="mb-8 rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-          <h2 className="text-lg font-semibold">Динамика входящих контактов</h2>
-        </section>
+        <ContactDynamicsSection />
 
         {/* Воронка и скорость обработки */}
         <div className="mb-8 grid grid-cols-1 gap-4 lg:grid-cols-2">
