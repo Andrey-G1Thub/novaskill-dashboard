@@ -1,6 +1,7 @@
 import ManagementKpiSection from './components/dashboard/ManagementKpiSection'
 import ContactDynamicsSection from './components/dashboard/ContactDynamicsSection'
 import SalesFunnelSection from './components/dashboard/SalesFunnelSection'
+import ResponseSpeedSection from './components/dashboard/ResponseSpeedSection'
 
 function App() {
   return (
@@ -39,11 +40,7 @@ function App() {
         <div className="mb-8 grid grid-cols-1 gap-4 lg:grid-cols-2">
           <SalesFunnelSection />
 
-          <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-semibold">
-              Скорость обработки обращений
-            </h2>
-          </section>
+          <ResponseSpeedSection />
         </div>
 
         {/* Численность */}
