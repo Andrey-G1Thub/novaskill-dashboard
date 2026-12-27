@@ -2,6 +2,7 @@ import ManagementKpiSection from './components/dashboard/ManagementKpiSection'
 import ContactDynamicsSection from './components/dashboard/ContactDynamicsSection'
 import SalesFunnelSection from './components/dashboard/SalesFunnelSection'
 import ResponseSpeedSection from './components/dashboard/ResponseSpeedSection'
+import StaffingSection from './components/dashboard/StaffingSection'
 
 function App() {
   return (
@@ -44,11 +45,7 @@ function App() {
         </div>
 
         {/* Численность */}
-        <section className="mb-8 rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-          <h2 className="text-lg font-semibold">
-            Расчёт численности собственного отдела
-          </h2>
-        </section>
+        <StaffingSection />
 
         {/* Рекомендация */}
         <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
