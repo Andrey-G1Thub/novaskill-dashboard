@@ -1,5 +1,6 @@
 import ManagementKpiSection from './components/dashboard/ManagementKpiSection'
 import ContactDynamicsSection from './components/dashboard/ContactDynamicsSection'
+import SalesFunnelSection from './components/dashboard/SalesFunnelSection'
 
 function App() {
   return (
@@ -36,9 +37,7 @@ function App() {
 
         {/* Воронка и скорость обработки */}
         <div className="mb-8 grid grid-cols-1 gap-4 lg:grid-cols-2">
-          <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-semibold">Воронка продаж</h2>
-          </section>
+          <SalesFunnelSection />
 
           <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
             <h2 className="text-lg font-semibold">
