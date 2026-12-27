@@ -1,7 +1,6 @@
 import ManagementKpiSection from './components/dashboard/ManagementKpiSection'
 import ContactDynamicsSection from './components/dashboard/ContactDynamicsSection'
-import SalesFunnelSection from './components/dashboard/SalesFunnelSection'
-import ResponseSpeedSection from './components/dashboard/ResponseSpeedSection'
+import LeadProcessingSection from './components/dashboard/LeadProcessingSection'
 import StaffingSection from './components/dashboard/StaffingSection'
 import ManagementRecommendationSection from './components/dashboard/ManagementRecommendationSection'
 
@@ -38,12 +37,8 @@ function App() {
         {/* Динамика контактов */}
         <ContactDynamicsSection />
 
-        {/* Воронка и скорость обработки */}
-        <div className="mb-8 grid grid-cols-1 gap-4 lg:grid-cols-2">
-          <SalesFunnelSection />
-
-          <ResponseSpeedSection />
-        </div>
+        {/* Обработка обращений и результат продаж */}
+        <LeadProcessingSection />
 
         {/* Численность */}
         <StaffingSection />
