@@ -3,6 +3,7 @@ import ContactDynamicsSection from './components/dashboard/ContactDynamicsSectio
 import SalesFunnelSection from './components/dashboard/SalesFunnelSection'
 import ResponseSpeedSection from './components/dashboard/ResponseSpeedSection'
 import StaffingSection from './components/dashboard/StaffingSection'
+import ManagementRecommendationSection from './components/dashboard/ManagementRecommendationSection'
 
 function App() {
   return (
@@ -48,9 +49,7 @@ function App() {
         <StaffingSection />
 
         {/* Рекомендация */}
-        <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-          <h2 className="text-lg font-semibold">Рекомендация руководителю</h2>
-        </section>
+        <ManagementRecommendationSection />
 
         <footer className="mt-8 border-t border-slate-200 pt-4 text-xs text-slate-400">
           NovaSkill · Аналитический отчёт · 2026
